@@ -1,1 +1,1 @@
-# Snake-Game
+In this project I create the legendary game of snake. This project contain OOB - object oriented programming between few files as food.py , score.py , snake.py which contain the snake body and movement and the main.py which is the body of the whole game. 
